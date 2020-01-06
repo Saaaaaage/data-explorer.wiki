@@ -49,7 +49,7 @@ This project will use:
 
 * Adding more than one dimension to the chart
 
-### Day 4
+#### Day 4
 
 * Focus on style, readability, and transitions
 
