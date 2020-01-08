@@ -13,7 +13,7 @@ In the Data Explorer, users will be able to:
 1. See a simple chart D3 chart showing (inequality? retirement?) in the US over time
 2. Change dimensions over which metrics are aggregated
 3. Change metric being measured
-4. Add additional dimensions to the chart
+4. Change dataset being visualized
 
 Project will include
 1. An About modal briefly describing the project, but mostly containing info about the developer
@@ -47,7 +47,7 @@ This project will use:
 
 #### Day 3
 
-* Adding more than one dimension to the chart
+* Adding selectable datasets
 
 #### Day 4
 
